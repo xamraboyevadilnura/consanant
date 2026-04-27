@@ -1,0 +1,2 @@
+var vowels = ['a','e','i','o','u','A','E','I','O','U','а','е','ё','и','о','у','ы','э','Ю','Я','О','У','И','Э'];
+function find() { var t = document.getElementById('text').value; var cons = ''; for (var i = 0; i < t.length; i++) { if (!vowels.includes(t[i]) && /[a-zA-Zа-яёЁ]/.test(t[i])) cons += t[i]; } document.getElementById('result').textContent = cons || 'Undosh yoq'; }
